@@ -38,3 +38,23 @@ Scored 1-5: Practicality / Specificity / Reusability / Memorability.
 Winner chosen: #6 — it is the only angle scoring 5 on practicality,
 specificity and reusability at once, and its "swap 2 slots" promise is
 itself the memorable hook.
+
+## Revision pass (14 Dec 2026)
+
+Critique of the submitted text (106 words / 776 chars, gates <120 / ≤780):
+practical, specific, reusable; slots lock every photographic decision and the
+example mirrors them in order. Flaws: [ACCENT] is the only slot without a
+default; the background slot nests a second bracket pair
+(`seamless pale [ACCENT]`); formula "rich true colors" vs example
+"true colors" mismatch; "chili seeds" is less accurate than flakes for
+chili crisp. Only 4 spare characters, so any addition must be bought with
+cuts. Variants scored P/S/R/M as above:
+
+| Variant | Tweak | P | S | R | M | Verdict |
+|---------|-------|---|---|---|---|---------|
+| A | Give [ACCENT: terracotta] a default, un-nest background to "seamless pale accent", align style to "true colors" both places, seeds→flakes; fund it by dropping redundant "only" (header already names the 2 swaps) and "rich" | 5 | 5 | 5 | 4 | **Chosen** — completes the all-slots-defaulted promise, fixes mirror + accuracy, stays in gate |
+| B | Prop clarity: [PROP: one group, far edge] + "seamless pale peach background" in example | 4 | 5 | 4 | 4 | Fixes a minor one-vs-three-chilies reading, but leaves ACCENT defaultless and costs "low"/"far" specificity to fit |
+| C | Swap guidance: [ACCENT: complementary] instead of a colour default | 4 | 4 | 4 | 3 | Guidance without a concrete starting colour is harder to paste-and-go; example already teaches the warm pairing |
+
+Applying variant A in two steps (formula first, then example + docstring),
+running the entry between steps to verify the gates.
